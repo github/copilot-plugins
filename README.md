@@ -23,6 +23,10 @@ This marketplace also references plugins hosted in other repositories:
 
 - **[Microsoft C++ Language Server](https://github.com/microsoft/cpp-language-server)** — Navigate and interact with your C++ code.
 
+- **[Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin)** — Official Agent Plugin for Kling image and video generation, with an OAuth-backed MCP connection and bundled skills. Uses a Global Kling account and its credits; see the [setup guide](https://kling.ai/app/mcp/guide).
+
+- **[Kling AI China Plugin](https://github.com/klingai-tech/claude-plugin-cn)** — Official China-region Agent Plugin for Kling image and video generation, with a separate OAuth-backed MCP connection and account credits. See the [setup guide](https://kling.ai/app/mcp/guide).
+
 - **[Microsoft Dataverse](https://github.com/microsoft/Dataverse-skills)** — `dataverse`. Build and manage Dataverse solutions: record CRUD and bulk data, queries, schema and metadata, administration, security, and solution lifecycle through MCP, CLI, and SDK workflows.
 
 - **[Power Platform Skills](https://github.com/microsoft/power-platform-skills)** — `power-pages`, `model-apps`, `mcp-apps`, `canvas-apps`, `code-apps-preview`, `mobile-app`, `power-automate`. Plugins for Power Platform development (Power Pages sites, model-driven and canvas apps, code apps, MCP App widgets, mobile apps, and Power Automate cloud flows).

@@ -23,9 +23,9 @@ This marketplace also references plugins hosted in other repositories:
 
 - **[Microsoft C++ Language Server](https://github.com/microsoft/cpp-language-server)** — Navigate and interact with your C++ code.
 
-- **[Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin)** — Official Agent Plugin for Kling image and video generation, with an OAuth-backed MCP connection and bundled skills. Uses a Global Kling account and its credits; see the [setup guide](https://kling.ai/app/mcp/guide).
+- **[Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin)** — Official Agent Plugin for Kling image and video generation, with an OAuth-backed MCP connection and bundled skills. Uses a Global Kling account and its credits; [install in VS Code](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dklingai-tech%252Fclaude-plugin%26plugin%3Dkling-ai-global-plugin) or see the [setup guide](https://kling.ai/app/mcp/guide).
 
-- **[Kling AI China Plugin](https://github.com/klingai-tech/claude-plugin-cn)** — Official China-region Agent Plugin for Kling image and video generation, with a separate OAuth-backed MCP connection and account credits. See the [setup guide](https://kling.ai/app/mcp/guide).
+- **[Kling AI China Plugin](https://github.com/klingai-tech/claude-plugin-cn)** — Official China-region Agent Plugin for Kling image and video generation, with a separate OAuth-backed MCP connection and account credits; [install in VS Code](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dklingai-tech%252Fclaude-plugin-cn%26plugin%3Dkling-ai-cn-plugin) or see the [setup guide](https://kling.ai/app/mcp/guide).
 
 - **[Microsoft Dataverse](https://github.com/microsoft/Dataverse-skills)** — `dataverse`. Build and manage Dataverse solutions: record CRUD and bulk data, queries, schema and metadata, administration, security, and solution lifecycle through MCP, CLI, and SDK workflows.
 

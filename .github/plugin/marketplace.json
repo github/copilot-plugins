@@ -442,7 +442,7 @@
         "repo": "klingai-tech/claude-plugin"
       },
       "description": "Official Kling AI Global Plugin for image and video generation, Elements, motion control, and task tracking through the Global MCP service.",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "author": {
         "name": "KLING AI Pte Ltd",
         "url": "https://kling.ai/"

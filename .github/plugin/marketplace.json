@@ -411,18 +411,43 @@
       "license": "MIT"
     },
     {
+      "name": "dataverse",
+      "source": {
+        "source": "github",
+        "repo": "microsoft/Dataverse-skills",
+        "path": ".github/plugins/dataverse"
+      },
+      "description": "Microsoft Dataverse plugin for coding agents, covering record CRUD, bulk data operations, advanced queries, schema and metadata, administration, security, environment management, and solution lifecycle through MCP, CLI, and SDK workflows.",
+      "author": {
+        "name": "Microsoft",
+        "url": "https://www.microsoft.com"
+      },
+      "homepage": "https://github.com/microsoft/Dataverse-skills",
+      "repository": "https://github.com/microsoft/Dataverse-skills",
+      "keywords": [
+        "dataverse",
+        "power-platform",
+        "power-apps",
+        "dynamics-365",
+        "dynamics-crm",
+        "finance-operations",
+        "xpp"
+      ],
+      "license": "MIT"
+    },
+    {
       "name": "adlicio",
       "source": {
         "source": "github",
         "repo": "daniel-ddtech/adlicio-plugin"
       },
-      "description": "Customer-voice research. Scrape comments and reviews from Reddit, YouTube, Amazon, TikTok, Instagram, Trustpilot, app stores and 20+ other sources, search Reddit and YouTube, pull top-performing short videos with their on-screen hooks, find Meta Ad Library competitor ads, and build brand and voice-of-customer reports. Hosted MCP server over OAuth, no API key to paste.",
+      "description": "Customer-voice research. Scrape comments and reviews from Reddit, YouTube, Amazon, TikTok, Instagram, Trustpilot, app stores and 30+ other sources, search Reddit and YouTube, pull top-performing short videos with their on-screen hooks, find Meta Ad Library competitor ads, and build brand and voice-of-customer reports. Hosted MCP server over OAuth, no API key to paste.",
       "version": "1.0.0",
       "author": {
         "name": "Adlicio",
         "url": "https://tryadlicio.com"
       },
-      "homepage": "https://tryadlicio.com/mcp",
+      "homepage": "https://tryadlicio.com/",
       "repository": "https://github.com/daniel-ddtech/adlicio-plugin",
       "keywords": [
         "adlicio",

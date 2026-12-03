@@ -441,7 +441,7 @@
         "source": "github",
         "repo": "daniel-ddtech/adlicio-plugin"
       },
-      "description": "Customer-voice research. Scrape comments and reviews from Reddit, YouTube, Amazon, TikTok, Instagram, Trustpilot, app stores and 30+ other sources, search Reddit and YouTube, pull top-performing short videos with their on-screen hooks, find Meta Ad Library competitor ads, and build brand and voice-of-customer reports. Hosted MCP server over OAuth, no API key to paste.",
+      "description": "Customer-voice research. Scrape comments and reviews from Reddit, YouTube, Amazon, TikTok, Instagram, Trustpilot, app stores and 25+ more sources, search Reddit and YouTube, pull top-performing short videos with their on-screen hooks, find Meta Ad Library competitor ads, and build brand and voice-of-customer reports. Hosted MCP server over OAuth, no API key to paste.",
       "version": "1.0.0",
       "author": {
         "name": "Adlicio",
